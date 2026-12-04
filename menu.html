@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StaySmooth — Our Drinks</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alata&family=Instrument+Sans:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="page-wrapper">
+
+    <header class="site-header">
+      <div class="header-inner">
+        <nav aria-label="Primary navigation" class="header-nav">
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle menu"
+                  aria-expanded="false" class="mobile-menu-toggle">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+          <ul class="nav-list">
+            <li><a href="OurStory.html" class="nav-link">About Us</a></li>
+            <li><a href="Menu.html" class="nav-link active">Our Drinks</a></li>
+            <li><a href="Contact.html#contact" class="nav-link">Location</a></li>
+          </ul>
+        </nav>
+        <a href="Home.html" class="brand-logo">STAYSMOOTH</a>
+        <div class="header-cta">
+          <a href="Menu.html" class="btn-primary">Try Now</a>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <ul>
+          <li><a href="OurStory.html">About Us</a></li>
+          <li><a href="Menu.html">Our Drinks</a></li>
+          <li><a href="Contact.html#contact">Location</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="main-content">
+
+      <section class="menu-hero">
+        <div class="menu-hero-inner">
+          <span class="badge" style="justify-content:center; display:inline-flex; margin-bottom:16px;">
+            <span class="dot"></span>
+            <span class="label">Menu Lengkap</span>
+          </span>
+          <h1 class="display-heading">Diracik segar, tiap gelas.</h1>
+          <p class="body-lg" style="max-width:640px; margin:16px auto 0;">
+            Semua smoothie dibuat dari buah asli tanpa gula tambahan.
+            Harga sudah termasuk cup 16 oz.
+          </p>
+
+          <div class="menu-filters">
+            <button class="filter-btn active" type="button" data-filter="all">Semua</button>
+            <button class="filter-btn" type="button" data-filter="signature">Signature</button>
+            <button class="filter-btn" type="button" data-filter="tropical">Tropical</button>
+            <button class="filter-btn" type="button" data-filter="green">Green</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="menu-grid" id="menu-grid">
+
+            <article class="menu-card" data-category="signature">
+              <div class="menu-card-image">
+                <img src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&w=600&q=80"
+                     alt="Mangga Progo" loading="lazy">
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3 class="menu-card-title">Mangga Progo</h3>
+                  <span class="menu-card-price">Rp 28.000</span>
+                </div>
+                <p class="menu-card-desc">
+                  Mangga harum manis Lembang, yogurt, dan sedikit madu.
+                </p>
+                <span class="menu-card-tag">Signature</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="signature">
+              <div class="menu-card-image">
+                <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=600&q=80"
+                     alt="Strawberry Sunset" loading="lazy">
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3 class="menu-card-title">Strawberry Sunset</h3>
+                  <span class="menu-card-price">Rp 30.000</span>
+                </div>
+                <p class="menu-card-desc">
+                  Stroberi Ciwidey, pisang, dan susu almond.
+                </p>
+                <span class="menu-card-tag">Signature</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="tropical">
+              <div class="menu-card-image">
+                <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=600&q=80"
+                     alt="Tropical Punch" loading="lazy">
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3 class="menu-card-title">Tropical Punch</h3>
+                  <span class="menu-card-price">Rp 29.000</span>
+                </div>
+                <p class="menu-card-desc">
+                  Nanas, mangga, dan jeruk segar dengan es serut.
+                </p>
+                <span class="menu-card-tag">Tropical</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="tropical">
+              <div class="menu-card-image">
+                <img src="https://images.unsplash.com/photo-1589733955941-5eeaf752f6dd?auto=format&fit=crop&w=600&q=80"
+                     alt="Coconut Breeze" loading="lazy">
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3 class="menu-card-title">Coconut Breeze</h3>
+                  <span class="menu-card-price">Rp 27.000</span>
+                </div>
+                <p class="menu-card-desc">
+                  Kelapa muda, nanas, dan sedikit perasan lemon.
+                </p>
+                <span class="menu-card-tag">Tropical</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="green">
+              <div class="menu-card-image">
+                <img src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?auto=format&fit=crop&w=600&q=80"
+                     alt="Green Reset" loading="lazy">
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3 class="menu-card-title">Green Reset</h3>
+                  <span class="menu-card-price">Rp 31.000</span>
+                </div>
+                <p class="menu-card-desc">
+                  Bayam, apel hijau, mentimun, dan jahe.
+                </p>
+                <span class="menu-card-tag">Green</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="green">
+              <div class="menu-card-image">
+                <img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=600&q=80"
+                     alt="Avocado Smooth" loading="lazy">
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3 class="menu-card-title">Avocado Smooth</h3>
+                  <span class="menu-card-price">Rp 32.000</span>
+                </div>
+                <p class="menu-card-desc">
+                  Alpukat mentega, susu oat, dan sedikit madu.
+                </p>
+                <span class="menu-card-tag">Green</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="section-lg" style="background-color:#F9FEF6; text-align:center;">
+        <div class="container">
+          <h2 class="display-heading" style="margin-bottom:16px;">Mau pesan untuk acara?</h2>
+          <p class="body-lg" style="max-width:560px; margin:0 auto 28px;">
+            Kami menerima pesanan grup untuk acara kampus, kantor, atau
+            ulang tahun. Hubungi kami untuk detail.
+          </p>
+          <div class="hero-actions" style="justify-content:center;">
+            <a href="Contact.html#contact" class="btn-primary">Hubungi Kami</a>
+            <a href="OurStory.html" class="btn-secondary">Cerita Kami</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">STAYSMOOTH</div>
+            <p class="footer-text">
+              Smoothie bar lokal di Bandung. Buah segar, diracik harian,
+              tanpa gula tambahan.
+            </p>
+          </div>
+          <div>
+            <div class="footer-title">Navigasi</div>
+            <div class="footer-links">
+              <a href="Home.html">Home</a>
+              <a href="OurStory.html">About Us</a>
+              <a href="Menu.html">Our Drinks</a>
+              <a href="Contact.html#contact">Location</a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-title">Kontak</div>
+            <div class="footer-links">
+              <a href="tel:+62224208819">+62 22 420 8819</a>
+              <a href="mailto:hello@staysmooth.id">hello@staysmooth.id</a>
+              <a href="#instagram">Instagram</a>
+              <a href="#tiktok">TikTok</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          © 2026 StaySmooth. Jl. Progo No. 22, Bandung.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (!toggle || !menu) return;
+      toggle.addEventListener('click', function () {
+        var isOpen = menu.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    })();
+
+    (function () {
+      var buttons = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('#menu-grid .menu-card');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          buttons.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var filter = btn.getAttribute('data-filter');
+          cards.forEach(function (card) {
+            var category = card.getAttribute('data-category');
+            card.style.display = (filter === 'all' || filter === category) ? 'flex' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,987 @@
+/* ============================================================
+   STAYSMOOTH — Stylesheet Utama
+   Folder: tugasweb
+   ============================================================ */
+
+/* ---------- 1. RESET & BASE ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #181D18;
+  font-family: "Alata", sans-serif;
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Material Symbols */
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  font-family: 'Material Symbols Outlined';
+  user-select: none;
+}
+
+/* ---------- 2. LAYOUT WRAPPER ---------- */
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: #FFAA2B;
+  color: #2A1700;
+  border-bottom: 1px solid #C3C8C1;
+}
+
+.header-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.mobile-menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  color: #181D18;
+  transition: background-color 180ms ease-out;
+}
+
+.mobile-menu-toggle:hover {
+  background-color: #EDF2EB;
+}
+
+.mobile-menu-toggle .material-symbols-outlined {
+  font-size: 20px;
+}
+
+.nav-list {
+  display: none;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-link {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+  color: #2A1700;
+  transition: opacity 180ms ease-out;
+}
+
+.nav-link:hover {
+  opacity: 0.75;
+}
+
+.nav-link.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+}
+
+.brand-logo {
+  font-family: "Oswald", sans-serif;
+  font-size: 28px;
+  line-height: 32px;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #2A1700;
+}
+
+.header-cta {
+  display: flex;
+  align-items: center;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background-color: #006D3B;
+  color: #FFFFFF;
+  padding: 12px 24px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 180ms ease-out;
+}
+
+.btn-primary:hover {
+  background-color: #3F9B63;
+}
+
+.btn-primary:focus-visible {
+  outline: 2px solid #006D3B;
+  outline-offset: 2px;
+}
+
+/* Mobile Dropdown */
+.mobile-menu {
+  display: none;
+  background-color: #FFAA2B;
+  border-top: 1px solid #C3C8C1;
+  padding: 16px 24px;
+}
+
+.mobile-menu.open {
+  display: block;
+}
+
+.mobile-menu ul {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mobile-menu a {
+  display: block;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+  color: #2A1700;
+}
+
+/* ============================================================
+   MAIN CONTENT
+   ============================================================ */
+.main-content {
+  flex: 1;
+}
+
+/* ---------- Section umum ---------- */
+.section {
+  padding: 48px 0;
+}
+
+.section-lg {
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Badge umum ---------- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+}
+
+.badge .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background-color: #3F9B63;
+}
+
+.badge .label {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #434843;
+}
+
+/* ---------- Typography helpers ---------- */
+.display-heading {
+  font-family: "Oswald", sans-serif;
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #181D18;
+  text-wrap: balance;
+}
+
+.headline-lg {
+  font-family: "Oswald", sans-serif;
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #181D18;
+}
+
+.body-lg {
+  font-family: "Alata", sans-serif;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #434843;
+  text-wrap: pretty;
+}
+
+.body-md {
+  font-family: "Alata", sans-serif;
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #434843;
+}
+
+/* ---------- Buttons tambahan ---------- */
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  color: #181D18;
+  border: 1px solid #C3C8C1;
+  padding: 12px 24px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+  transition: background-color 180ms ease-out;
+}
+
+.btn-secondary:hover {
+  background-color: #EDF2EB;
+}
+
+/* ---------- Card umum ---------- */
+.card-white {
+  border-radius: 24px;
+  background-color: #FFFFFF;
+  border: 1px solid #C3C8C1;
+  padding: 24px;
+}
+
+/* ============================================================
+   CONTACT PAGE
+   ============================================================ */
+.contact-section {
+  padding: 48px 0;
+  background-color: #FFFFFF;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.contact-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+}
+
+.contact-badge .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background-color: #3F9B63;
+}
+
+.contact-badge .label {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #434843;
+}
+
+.contact-heading {
+  font-family: "Oswald", sans-serif;
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #181D18;
+  text-wrap: balance;
+}
+
+.contact-intro {
+  font-family: "Alata", sans-serif;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #434843;
+  text-wrap: pretty;
+}
+
+.contact-card {
+  border-radius: 24px;
+  background-color: #F9FEF6;
+  border: 1px solid #C3C8C1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.contact-item .icon {
+  font-size: 20px;
+  color: #006D3B;
+  flex-shrink: 0;
+}
+
+.contact-item .details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contact-item .field-label {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #434843;
+}
+
+.contact-item .field-value {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  color: #181D18;
+  font-variant-numeric: tabular-nums;
+  transition: color 180ms ease-out;
+}
+
+.contact-item a.field-value:hover {
+  color: #006D3B;
+}
+
+.contact-item .field-desc {
+  font-family: "Alata", sans-serif;
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #434843;
+}
+
+.social-section {
+  padding-top: 16px;
+  border-top: 1px solid #C3C8C1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.social-section .field-label {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #434843;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  border: 1px solid #C3C8C1;
+  padding: 8px 16px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+  color: #181D18;
+  transition: background-color 180ms ease-out;
+}
+
+.social-link .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+}
+
+.social-link.instagram:hover { background-color: #FFECF1; }
+.social-link.tiktok:hover    { background-color: #EDF2EB; }
+.social-link.whatsapp:hover  { background-color: #C2FFD1; }
+
+.social-link .dot.instagram { background-color: #F5A9C8; }
+.social-link .dot.tiktok    { background-color: #5F4BEB; }
+.social-link .dot.whatsapp  { background-color: #3F9B63; }
+
+.maps-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 9999px;
+  background-color: #006D3B;
+  color: #FFFFFF;
+  padding: 12px 24px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+  transition: background-color 180ms ease-out;
+}
+
+.maps-btn:hover {
+  background-color: #3F9B63;
+}
+
+.maps-btn:focus-visible {
+  outline: 2px solid #006D3B;
+  outline-offset: 2px;
+}
+
+.maps-btn .material-symbols-outlined {
+  font-size: 16px;
+}
+
+.map-container {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid #C3C8C1;
+  background-color: #C2FFD1;
+  height: 384px;
+}
+
+.map-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ============================================================
+   HOME PAGE
+   ============================================================ */
+.hero {
+  background: linear-gradient(135deg, #FFE27A 0%, #FFAA2B 100%);
+  padding: 64px 0;
+}
+
+.hero-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-title {
+  font-family: "Oswald", sans-serif;
+  font-size: 48px;
+  line-height: 52px;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #2A1700;
+  text-wrap: balance;
+  margin-bottom: 16px;
+}
+
+.hero-subtitle {
+  font-family: "Alata", sans-serif;
+  font-size: 18px;
+  line-height: 28px;
+  color: #2A1700;
+  max-width: 520px;
+  margin-bottom: 28px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-visual {
+  position: relative;
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: 0 24px 48px rgba(24, 29, 24, 0.15);
+}
+
+.hero-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.feature-card {
+  border-radius: 24px;
+  background-color: #F9FEF6;
+  border: 1px solid #C3C8C1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 180ms ease-out, box-shadow 180ms ease-out;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(24, 29, 24, 0.08);
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #C2FFD1;
+  color: #006D3B;
+}
+
+.feature-icon .material-symbols-outlined {
+  font-size: 24px;
+}
+
+.feature-title {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 600;
+  color: #181D18;
+}
+
+/* ============================================================
+   OUR STORY PAGE
+   ============================================================ */
+.story-hero {
+  background-color: #FFECF1;
+  padding: 64px 0;
+}
+
+.story-hero-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.story-hero-inner .display-heading {
+  margin-bottom: 16px;
+}
+
+.story-hero-inner .body-lg {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.story-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.story-image {
+  border-radius: 32px;
+  overflow: hidden;
+  border: 1px solid #C3C8C1;
+}
+
+.story-image img {
+  width: 100%;
+  display: block;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 16px;
+}
+
+.timeline-year {
+  font-family: "Oswald", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #006D3B;
+  min-width: 72px;
+}
+
+.timeline-body h3 {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #181D18;
+  margin-bottom: 4px;
+}
+
+/* ============================================================
+   MENU PAGE
+   ============================================================ */
+.menu-hero {
+  background-color: #FFEEDE;
+  padding: 64px 0;
+  text-align: center;
+}
+
+.menu-hero-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.menu-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.filter-btn {
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  border: 1px solid #C3C8C1;
+  padding: 8px 16px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #181D18;
+  transition: background-color 180ms ease-out;
+}
+
+.filter-btn:hover {
+  background-color: #EDF2EB;
+}
+
+.filter-btn.active {
+  background-color: #006D3B;
+  color: #FFFFFF;
+  border-color: #006D3B;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.menu-card {
+  border-radius: 24px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  border: 1px solid #C3C8C1;
+  display: flex;
+  flex-direction: column;
+  transition: transform 180ms ease-out, box-shadow 180ms ease-out;
+}
+
+.menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(24, 29, 24, 0.08);
+}
+
+.menu-card-image {
+  height: 200px;
+  overflow: hidden;
+}
+
+.menu-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.menu-card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.menu-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.menu-card-title {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #181D18;
+}
+
+.menu-card-price {
+  font-family: "Oswald", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #006D3B;
+  white-space: nowrap;
+}
+
+.menu-card-desc {
+  font-family: "Alata", sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+  color: #434843;
+}
+
+.menu-card-tag {
+  align-self: flex-start;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background-color: #C2FFD1;
+  color: #006D3B;
+  margin-top: 4px;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer {
+  background-color: #181D18;
+  color: #FFFFFF;
+  padding: 48px 0 24px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.footer-brand {
+  font-family: "Oswald", sans-serif;
+  font-size: 28px;
+  line-height: 32px;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  margin-bottom: 12px;
+}
+
+.footer-text {
+  font-family: "Alata", sans-serif;
+  font-size: 15px;
+  line-height: 24px;
+  color: #C3C8C1;
+}
+
+.footer-title {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #FFAA2B;
+  margin-bottom: 12px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-links a {
+  font-family: "Alata", sans-serif;
+  font-size: 15px;
+  color: #C3C8C1;
+  transition: color 180ms ease-out;
+}
+
+.footer-links a:hover {
+  color: #FFFFFF;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid #434843;
+  font-family: "Alata", sans-serif;
+  font-size: 13px;
+  color: #737872;
+  text-align: center;
+}
+
+/* ============================================================
+   RESPONSIVE — MD (768px)
+   ============================================================ */
+@media (min-width: 768px) {
+  .header-inner { padding: 0 32px; }
+  .mobile-menu-toggle { display: none; }
+  .nav-list { display: flex; }
+  .mobile-menu { display: none !important; }
+
+  .container { padding: 0 32px; }
+  .section { padding: 80px 0; }
+
+  .contact-section { padding: 80px 0; }
+  .contact-grid {
+    grid-template-columns: repeat(12, 1fr);
+    gap: 48px;
+  }
+  .contact-left { grid-column: span 5; }
+  .contact-right { grid-column: span 7; }
+  .contact-heading { font-size: 64px; line-height: 68px; }
+  .map-container { height: 600px; }
+
+  .hero { padding: 96px 0; }
+  .hero-inner {
+    padding: 0 32px;
+    grid-template-columns: 1fr 1fr;
+  }
+  .hero-title { font-size: 64px; line-height: 68px; }
+
+  .display-heading { font-size: 64px; line-height: 68px; }
+  .headline-lg { font-size: 40px; line-height: 46px; letter-spacing: -0.02em; }
+
+  .feature-grid { grid-template-columns: repeat(3, 1fr); }
+  .story-content { grid-template-columns: 1fr 1fr; }
+  .menu-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+}
+
+@media (min-width: 1024px) {
+  .menu-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ============================================================
+   ACCESSIBILITY
+   ============================================================ */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #006D3B;
+  outline-offset: 2px;
+}

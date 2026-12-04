@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StaySmooth — Contact</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alata&family=Instrument+Sans:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet"
+  >
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="page-wrapper">
+
+    <!-- ============================================================
+         1. HEADER
+         ============================================================ -->
+    <header class="site-header">
+      <div class="header-inner">
+
+        <!-- Left: Navigation -->
+        <nav aria-label="Primary navigation" class="header-nav">
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+            class="mobile-menu-toggle"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+
+          <ul class="nav-list">
+            <li>
+              <a href="../OurStory.html" class="nav-link">About Us</a>
+            </li>
+            <li>
+              <a href="../menu.html" class="nav-link">Our Drinks</a>
+            </li>
+            <li>
+              <a href="#contact" class="nav-link active">Location</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Center: Logo -->
+        <a href="../home/Home.html" class="brand-logo">STAYSMOOTH</a>
+
+        <!-- Right: CTA -->
+        <div class="header-cta">
+          <a href="../menu.html" class="btn-primary">Try Now</a>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="mobile-menu">
+        <ul>
+          <li><a href="../ourStory.html">About Us</a></li>
+          <li><a href="../menu.html">Our Drinks</a></li>
+          <li><a href="#contact">Location</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- ============================================================
+         MAIN
+         ============================================================ -->
+    <main class="main-content">
+
+      <!-- 2. CONTACT SECTION -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <div class="contact-grid">
+
+            <!-- ========== Left Column ========== -->
+            <div class="contact-left">
+
+              <!-- Badge -->
+              <div class="contact-badge">
+                <span class="dot"></span>
+                <span class="label">Contact &amp; Store</span>
+              </div>
+
+              <!-- Heading -->
+              <h1 class="contact-heading">Come say hi in Bandung.</h1>
+
+              <!-- Intro -->
+              <p class="contact-intro">
+                Questions about group orders, campus events, or seasonal fruit?
+                Reach our Jalan Progo counter directly.
+              </p>
+
+              <!-- Contact Info Card -->
+              <article class="contact-card">
+
+                <!-- Phone -->
+                <div class="contact-item">
+                  <span class="material-symbols-outlined icon" aria-hidden="true">call</span>
+                  <div class="details">
+                    <span class="field-label">Phone</span>
+                    <a href="tel:+62224208819" class="field-value">+62 22 420 8819</a>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="contact-item">
+                  <span class="material-symbols-outlined icon" aria-hidden="true">mail</span>
+                  <div class="details">
+                    <span class="field-label">Email</span>
+                    <a href="mailto:hello@staysmooth.id" class="field-value">hello@staysmooth.id</a>
+                  </div>
+                </div>
+
+                <!-- Address -->
+                <div class="contact-item">
+                  <span class="material-symbols-outlined icon" aria-hidden="true">location_on</span>
+                  <div class="details">
+                    <span class="field-label">Bandung Address</span>
+                    <p class="field-value">Jl. Progo No. 22, Citarum</p>
+                    <p class="field-desc">
+                      Kec. Bandung Wetan, Kota Bandung 40115 · Open daily 08:00 – 21:00 WIB
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-section">
+                  <span class="field-label">Social Links</span>
+                  <div class="social-links">
+                    <a href="#instagram" class="social-link instagram">
+                      <span class="dot instagram"></span>
+                      <span>Instagram</span>
+                    </a>
+                    <a href="#tiktok" class="social-link tiktok">
+                      <span class="dot tiktok"></span>
+                      <span>TikTok</span>
+                    </a>
+                    <a href="#whatsapp" class="social-link whatsapp">
+                      <span class="dot whatsapp"></span>
+                      <span>WhatsApp</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Maps Button -->
+              <div>
+                <a
+                  href="https://maps.google.com/?q=Jalan+Progo+22+Bandung"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="maps-btn"
+                >
+                  <span class="material-symbols-outlined" aria-hidden="true">directions</span>
+                  <span>Open in Maps</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- ========== Right Column: Map ========== -->
+            <div class="contact-right">
+              <div class="map-container">
+                <img
+                  src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1200&q=80"
+                  alt="Peta lokasi StaySmooth di Jalan Progo, Bandung"
+                  loading="lazy"
+                >
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ============================================================
+       SCRIPT — Mobile Menu Toggle
+       ============================================================ -->
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+
+      if (!toggle || !menu) return;
+
+      toggle.addEventListener('click', function () {
+        var isOpen = menu.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    })();
+  </script>
+</body>
+</html>
